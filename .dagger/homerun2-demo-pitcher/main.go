@@ -7,15 +7,15 @@ package main
 
 import (
 	"context"
-	"dagger/dagger/internal/dagger"
+	"dagger/homerun2-demo-pitcher/internal/dagger"
 	"fmt"
 	"strings"
 )
 
-type Dagger struct{}
+type Homerun2DemoPitcher struct{}
 
 // Lint runs golangci-lint on the source code
-func (m *Dagger) Lint(
+func (m *Homerun2DemoPitcher) Lint(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -28,7 +28,7 @@ func (m *Dagger) Lint(
 }
 
 // Build compiles the Go binary
-func (m *Dagger) Build(
+func (m *Homerun2DemoPitcher) Build(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -58,7 +58,7 @@ func (m *Dagger) Build(
 }
 
 // BuildImage builds a container image using ko and optionally pushes it
-func (m *Dagger) BuildImage(
+func (m *Homerun2DemoPitcher) BuildImage(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -75,7 +75,7 @@ func (m *Dagger) BuildImage(
 }
 
 // ScanImage scans a container image for vulnerabilities using Trivy
-func (m *Dagger) ScanImage(
+func (m *Homerun2DemoPitcher) ScanImage(
 	ctx context.Context,
 	imageRef string,
 	// +optional
@@ -88,7 +88,7 @@ func (m *Dagger) ScanImage(
 }
 
 // BuildAndTestBinary builds the binary and runs integration tests with Redis
-func (m *Dagger) BuildAndTestBinary(
+func (m *Homerun2DemoPitcher) BuildAndTestBinary(
 	ctx context.Context,
 	source *dagger.Directory,
 	// +optional
@@ -205,7 +205,7 @@ exit 0
 
 // SmokeTest sends test messages to a deployed pitcher instance sequentially
 // with a delay between each, verifies HTTP responses, and returns a test report.
-func (m *Dagger) SmokeTest(
+func (m *Homerun2DemoPitcher) SmokeTest(
 	ctx context.Context,
 	// The base URL of the deployed pitcher (e.g., https://homerun2-demo-pitcher.example.com)
 	endpoint string,
