@@ -10,7 +10,7 @@ homerun2-demo-pitcher — Demo and test source for homerun2: a web composer and 
 - **HTTP**: stdlib `net/http` (no framework)
 - **Queue**: Redis Streams via `homerun-library`
 - **Build**: ko (`.ko.yaml`), no Dockerfile
-- **CI**: Dagger modules (`dagger/main.go`), Taskfile
+- **CI**: Dagger modules (`.dagger/homerun2-demo-pitcher/main.go`), Taskfile
 - **Infra**: GitHub Actions, semantic-release, renovate
 
 ## Git Workflow

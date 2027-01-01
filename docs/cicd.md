@@ -27,7 +27,7 @@ See [Preview Environments](preview-environments.md) for the full flow, AppSet an
 
 ## Dagger Functions
 
-The `dagger/` module provides:
+The module `.dagger/homerun2-demo-pitcher/` (Dagger 1.0 or later) provides:
 
 | Function | Description |
 |----------|-------------|
